@@ -1,0 +1,33 @@
+clicks,nits,typical_use
+0,108,Minimum (0 clicks)
+1,126,—
+2,146,—
+3,170,—
+4,198,BT.2408 Reference White (~200 nits)
+5,225,—
+6,261,—
+7,308,Low-luminance SDR/HDR displays
+8,357,—
+9,406,DisplayHDR 400 / True Black 400 OLEDs
+10,478,Entry-level HDR monitors (~450–500 nits)
+11,552,Budget HDR TVs
+12,638,"LG B3/B4 OLED, LG 27GR95QE, HDR600"
+13,737,"LG C1/C2, Sony A80L (~750 nits)"
+14,850,"LG C3/C4 42–48"", Sony BRAVIA 8 (~800–850 nits)"
+15,982,"LG C4 55""+, AW3225QF, PG32UCDM, MSI 321URX (1,000 nits)"
+16,1133,"LG C5, Samsung S90D, AOC Q27G3XMN (~1,150–1,200 nits)"
+17,1308,"Samsung S95C, Sony A95L (~1,350 nits)"
+18,1509,"LG G4, Panasonic Z95A, TCL QM7 (~1,500 nits)"
+19,1742,"Samsung S95D, Hisense U8K (~1,750 nits)"
+20,2010,"Samsung QN90D / S95F (~2,000–2,100 nits)"
+21,2321,"LG G5 OLED (~2,300 nits)"
+22,2680,"Hisense U8N, Sony BRAVIA 9 (~2,650–2,700 nits)"
+23,3096,"TCL QM8 Mini-LED (~3,100 nits)"
+24,3578,"Ultra-bright flagship Mini-LED (~3,500 nits)"
+25,4136,"4,000-nit mastering / DTM ceiling"
+26,4784,Extreme tone-mapping headroom
+27,5535,—
+28,6405,—
+29,7412,—
+30,8578,—
+31,10000,"PQ absolute maximum (10,000 nits)"

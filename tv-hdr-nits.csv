@@ -1,0 +1,56 @@
+id,brand,model,category,panel_type,peak_nits_10pct,full_field_nits,supports_hgig,ps5_clicks_hgig,ps5_matched_nits,recommended_mode,notes
+lg-g5,LG,"LG G5 OLED (55""–83"")",TV,oled,2300,370,true,21,2321,Game Optimizer + HGiG,Primary RGB Tandem OLED. Use HGiG for accurate specular tracking.
+lg-g4,LG,"LG G4 OLED (55""–83"")",TV,oled,1500,260,true,18,1509,Game Optimizer + HGiG,MLA OLED panel; strong highlight headroom with true 0-nit blacks.
+lg-g3,LG,"LG G3 OLED (55""–77"")",TV,oled,1400,235,true,17,1308,Game Optimizer + HGiG,First-gen MLA OLED; keep Dynamic Tone Mapping OFF when using HGiG.
+lg-g2,LG,LG G2 OLED,TV,oled,980,190,true,15,982,Game Optimizer + HGiG,"EVO heatsink panel; ~1,000-nit reference class."
+lg-c5,LG,"LG C5 OLED (55""–83"")",TV,oled,1150,225,true,16,1133,Game Optimizer + HGiG,2025 C-series brightness boost; 16 PS5 clicks in HGiG.
+lg-c4-55,LG,"LG C4 OLED (55""–83"")",TV,oled,1000,205,true,15,982,Game Optimizer + HGiG,"Gold-standard 1,000-nit baseline display for GTA 6 community calibration."
+lg-c4-42,LG,"LG C4 OLED (42"" / 48"")",TV,oled,850,175,true,14,850,Game Optimizer + HGiG,"Smaller 42""/48"" panels lack Brightness Booster; use 14 PS5 clicks."
+lg-c3,LG,"LG C3 OLED (55""–83"")",TV,oled,800,165,true,14,850,Game Optimizer + HGiG,Classic 800-nit WOLED; keep Black Stabilizer at default 10.
+lg-c2,LG,"LG C2 OLED (55""–77"")",TV,oled,780,160,true,13,737,Game Optimizer + HGiG,Use 13–14 PS5 clicks in HGiG; avoid DTM unless in bright room.
+lg-c1,LG,LG C1 OLED,TV,oled,740,145,true,13,737,Game Optimizer + HGiG,13 PS5 clicks; great shadow detail with Black Level 18–20 in GTA 6.
+lg-b4,LG,LG B4 OLED,TV,oled,660,140,true,12,638,Game Optimizer + HGiG,Entry-level LG OLED; 12 PS5 clicks preserves highlight detail.
+lg-b3,LG,LG B3 OLED,TV,oled,620,130,true,12,638,Game Optimizer + HGiG,12 PS5 clicks in HGiG.
+samsung-s95f,Samsung,Samsung S95F QD-OLED,TV,qdoled,2100,380,true,20,2010,Game Mode + Game HDR Basic (HGiG),Set HDR Tone Mapping to Static and Game HDR to Basic for true HGiG.
+samsung-s95d,Samsung,Samsung S95D QD-OLED,TV,qdoled,1750,310,true,19,1742,Game Mode + Game HDR Basic (HGiG),Matte anti-glare coating; raise Black Level +1–2 in bright daytime rooms.
+samsung-s95c,Samsung,Samsung S95C QD-OLED,TV,qdoled,1380,260,true,17,1308,Game Mode + Game HDR Basic (HGiG),17–18 PS5 clicks; verify ST.2084 slider is at 0.
+samsung-s90d,Samsung,"Samsung S90D QD-OLED (55""–77"")",TV,qdoled,1200,245,true,16,1133,Game Mode + Game HDR Basic (HGiG),"Ensure Game HDR is Basic (HGiG), not Advanced, before calibrating."
+samsung-s90c,Samsung,Samsung S90C QD-OLED,TV,qdoled,1080,215,true,16,1133,Game Mode + Game HDR Basic (HGiG),15–16 PS5 clicks; Peak Brightness set to High.
+samsung-qn90d,Samsung,Samsung QN90D Neo QLED Mini-LED,TV,miniled,2100,760,true,20,2010,Game Mode + Game HDR Basic (HGiG),Bright living-room beast; Local Dimming set to Standard or High.
+samsung-qn90c,Samsung,Samsung QN90C Neo QLED Mini-LED,TV,miniled,1850,680,true,19,1742,Game Mode + Game HDR Basic (HGiG),19–20 PS5 clicks; very high full-field brightness.
+samsung-qn85d,Samsung,Samsung QN85D Mini-LED,TV,miniled,1200,520,true,16,1133,Game Mode + Game HDR Basic,16 PS5 clicks.
+sony-a95l,Sony,Sony A95L QD-OLED,TV,qdoled,1380,260,true,17,1308,Game Mode + HDR Tone Mapping: Gradation Preferred / Off,"With Auto HDR Tone Mapping on PS5, Sony sets optimal 17–18 clicks automatically."
+sony-bravia-9,Sony,Sony BRAVIA 9 Mini-LED,TV,miniled,2700,820,true,22,2680,Game Mode + HDR Tone Mapping: Off (HGiG),Reference Mini-LED; set Local Dimming to High for deep night scenes.
+sony-bravia-8,Sony,Sony BRAVIA 8 OLED,TV,oled,850,180,true,14,850,Game Mode + HDR Tone Mapping: Off,14 PS5 clicks; pairs natively with PS5 Auto HDR Tone Mapping.
+sony-a80l,Sony,Sony A80L OLED,TV,oled,780,165,true,13,737,Game Mode + HDR Tone Mapping: Off,13–14 PS5 clicks.
+sony-x90l,Sony,Sony X90L Full-Array LED,TV,led,1250,620,true,17,1308,Game Mode + Local Dimming High,Set Tone Mapping to Gradation Preferred; 16–17 PS5 clicks.
+sony-x93l,Sony,Sony X93L Mini-LED,TV,miniled,1650,670,true,19,1742,Game Mode + HDR Tone Mapping: Off,18–19 PS5 clicks.
+tcl-qm8-2025,TCL,TCL QM851G / QM8 Mini-LED,TV,miniled,3100,900,true,23,3096,Game Mode + Dynamic Tone Mapping Off,Extreme peak output; cap GTA 6 Max Brightness so sky clouds keep texture.
+tcl-qm7,TCL,TCL QM751G / QM7 Mini-LED,TV,miniled,1550,620,true,18,1509,Game Mode + Local Contrast High,Best value mid-range Mini-LED; 18 PS5 clicks.
+tcl-c855,TCL,TCL C855 / C805 Mini-LED (EU/UK),TV,miniled,2200,740,true,21,2321,Game Master + HGiG,20–21 PS5 clicks in HGiG.
+hisense-u8n,Hisense,Hisense U8N Mini-LED,TV,miniled,2650,780,true,22,2680,HDR Game + Active Contrast Off,22 PS5 clicks; disable Active Contrast to prevent crushed shadows.
+hisense-u8k,Hisense,Hisense U8K Mini-LED,TV,miniled,1700,620,true,19,1742,HDR Game + Local Dimming High,19 PS5 clicks.
+hisense-u7n,Hisense,Hisense U7N Mini-LED,TV,miniled,1200,520,true,16,1133,HDR Game + Local Dimming High,16 PS5 clicks.
+hisense-u6n,Hisense,Hisense U6N Mini-LED,TV,miniled,620,390,false,12,638,HDR Game,12 PS5 clicks.
+panasonic-z95a,Panasonic,Panasonic Z95A OLED,TV,oled,1550,265,true,18,1509,True Game Mode + HGiG,Reference-grade color accuracy out of the box; 18 PS5 clicks.
+aw3225qf,Alienware,"Alienware AW3225QF (32"" 4K QD-OLED)",Monitor,qdoled,1000,250,true,15,982,HDR Peak 1000 (or True Black 400 for brighter daytime APL),In Peak 1000 mode use 15 PS5 clicks; in True Black 400 mode drop to 9–10 clicks.
+aw3423dwf,Alienware,"Alienware AW3423DWF (34"" QD-OLED)",Monitor,qdoled,980,245,true,15,982,HDR Peak 1000 + Console Mode Source Tone Map,"Enable Source Tone Map on firmware M3B104+ for accurate 1,000-nit tracking."
+aw2725df,Alienware,"Alienware AW2725DF (27"" 360Hz QD-OLED)",Monitor,qdoled,990,250,true,15,982,HDR Peak 1000,15 PS5 clicks in Peak 1000 mode.
+asus-pg32ucdm,ASUS,"ASUS ROG Swift PG32UCDM (32"" 4K QD-OLED)",Monitor,qdoled,1000,255,true,15,982,Console HDR (Dynamic Brightness Boost OFF),"Console HDR mode tracks PQ cleanly to 1,000 nits (15 PS5 clicks)."
+asus-pg27ucdm,ASUS,"ASUS ROG Swift PG27UCDM (27"" 4K QD-OLED)",Monitor,qdoled,1020,260,true,15,982,Console HDR,15 PS5 clicks.
+asus-pg27aqdm,ASUS,"ASUS ROG Swift PG27AQDM (27"" WOLED)",Monitor,oled,920,210,true,15,982,Gaming HDR (Uniform Brightness OFF),14–15 PS5 clicks.
+msi-321urx,MSI,"MSI MPG 321URX (32"" 4K QD-OLED)",Monitor,qdoled,1000,250,true,15,982,Peak 1000 nits (or True Black 400),15 PS5 clicks in Peak 1000 mode; 9–10 clicks in True Black 400.
+msi-271qrx,MSI,"MSI MPG 271QRX (27"" QD-OLED)",Monitor,qdoled,990,250,true,15,982,Peak 1000 nits,15 PS5 clicks.
+gigabyte-fo32u2p,Gigabyte,"Gigabyte AORUS FO32U2P (32"" 4K QD-OLED)",Monitor,qdoled,1010,255,true,15,982,HDR Peak 1000 (APL Stabilize High),15 PS5 clicks.
+lg-32gs95ue,LG,"LG UltraGear 32GS95UE (32"" 4K WOLED)",Monitor,oled,1200,270,true,16,1133,Gamer 1 + Peak Brightness High,16 PS5 clicks; MLA+ matte WOLED.
+lg-27gr95qe,LG,"LG UltraGear 27GR95QE (27"" WOLED)",Monitor,oled,650,165,true,12,638,Gamer 1,12 PS5 clicks; dark room recommended.
+samsung-g80sd,Samsung,"Samsung Odyssey OLED G8 (G80SD 32"" 4K)",Monitor,qdoled,1000,250,true,15,982,Game HDR Basic + Peak Brightness High,15 PS5 clicks with Peak Brightness High.
+samsung-g9-oled,Samsung,"Samsung Odyssey OLED G9 (49"")",Monitor,qdoled,980,245,true,15,982,Game HDR Basic + Peak Brightness High,15 PS5 clicks.
+samsung-neo-g8,Samsung,"Samsung Odyssey Neo G8 (32"" Mini-LED)",Monitor,miniled,1150,420,true,16,1133,Local Dimming High + Dynamic,16 PS5 clicks.
+sony-inzone-m9,Sony,"Sony INZONE M9 / M9 II (27"" FALD)",Monitor,led,760,420,true,13,737,PS5 Auto HDR Tone Mapping ON,13–14 PS5 clicks.
+aoc-q27g3xmn,AOC,"AOC Q27G3XMN (27"" Budget Mini-LED)",Monitor,miniled,1150,520,false,16,1133,DisplayHDR + Local Dimming Strong,Best budget true-HDR monitor; 16 PS5 clicks.
+generic-hdr400,Generic,DisplayHDR 400 Monitor (True Black 400 / IPS),Monitor,led,420,350,false,9,406,DisplayHDR 400,Use 9–10 PS5 clicks; avoid pushing GTA 6 Max Brightness too high.
+generic-hdr600,Generic,DisplayHDR 600 Monitor / Mid-Range TV,Monitor,led,620,420,false,12,638,DisplayHDR 600,12 PS5 clicks.
+generic-oled-1000,Generic,"Standard 1,000-Nit OLED TV / Monitor",TV,oled,1000,210,true,15,982,Game Mode + HGiG,"Universal 1,000-nit reference OLED profile."
+generic-miniled-2000,Generic,"High-Brightness 2,000-Nit Mini-LED TV",TV,miniled,2000,700,true,20,2010,Game Mode + HGiG / DTM Off,"Universal 2,000-nit Mini-LED profile."
+steam-deck-oled,Valve,Steam Deck OLED (Handheld),Monitor,oled,1000,600,true,15,982,Native SteamOS HDR,"Remarkably high 1,000-nit specular highlights on a 7.4"" OLED screen."
